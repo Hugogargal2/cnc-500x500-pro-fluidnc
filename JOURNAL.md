@@ -3,7 +3,7 @@ title: "CNC-500x500"
 github: "https://github.com/Hugogargal2/cnc-500x500-pro-fluidnc"
 description: "Una fresadora CNC de escritorio de 500x500 mm diseñada desde cero en aluminio mecanizado, sin piezas impresas en 3D, para lograr la rigidez necesaria al cortar madera, plásticos, aluminio y fabricar mis propias placas PCB. Incluye una controladora propia con ESP32 (FluidNC) y sensores automáticos de posición y altura para calibrar la herramienta con precisión y agilizar la creación de futuros proyectos de hardware."
 created_at: "2026-11-30"
-total_time: "5h"
+total_time: "7h 30m"
 ---
 
 # November 30, 2026: Configuración inicial y comienzo del diseño CAD
@@ -25,3 +25,14 @@ total_time: "5h"
 ![](https://fabricate.hackclub-assets.com/70e33b7fc67f885c8c83259079a450194cb7a61298a412e5145efe3544e20dbb/image-png/Captura%20de%20pantalla%202026-11-30%20233643.png)
 
 **Total time spent: 5h**
+
+
+# December 1, 2026: Primer intento de diseño (Fallido)
+
+Intenté hacer la base completa desde 0 con perfiles caseros, pero la mayoría de las piezas no encajaban entre sí en el montaje. Desde ahora intentaré utilizar la mayoría de piezas online predefinidas que pueda para que encaje todo al milímetro.
+
+Me dí cuenta que los perfiles que estaba creando eran un bloque macizo y no se le podían hacer ajustes si algo fallaba así que voy a volver a diseñar la base desde el principio
+
+![](https://fabricate.hackclub-assets.com/dd29e5d4b625618e87587ad239d161ed3f70fb8cc04a28c55107fba8125f87fb/image-png/Captura%20de%20pantalla%202026-12-01%20172502.png)
+
+**Total time spent: 2h 30m**
