@@ -24,7 +24,7 @@ total_time: "7h 30m"
 ![](https://fabricate.hackclub-assets.com/9c0dfbbd2c33e6ec5673d2e248fba77b97ff5666dff6134783d1c4666fbce815/image-png/Captura%20de%20pantalla%202026-11-30%20233639.png)
 ![](https://fabricate.hackclub-assets.com/70e33b7fc67f885c8c83259079a450194cb7a61298a412e5145efe3544e20dbb/image-png/Captura%20de%20pantalla%202026-11-30%20233643.png)
 
-**Total time spent: 5h**
+**Total time spent: 4h**
 
 
 # December 1, 2026: Primer intento de diseño (Fallido)
