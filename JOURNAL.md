@@ -17,8 +17,8 @@ total_time: "7h 30m"
 -Inicio de modelado de las placas laterales y los perfiles
 
 
-![](https://fabricate.hackclub-assets.com/506c333cad1484a11c7beaaa0f10a5d7c4f8df9295bfcbf3797f8665b2b26da2/image-png/Captura%20de%20pantalla%202026-11-30%20225910.png)
 ![](https://fabricate.hackclub-assets.com/ada16a3e77bc7f21c62defdc083154220f13c69fe188e982912f835b323474fe/image-png/Captura%20de%20pantalla%202026-11-30%20230716.png)
+![](https://fabricate.hackclub-assets.com/506c333cad1484a11c7beaaa0f10a5d7c4f8df9295bfcbf3797f8665b2b26da2/image-png/Captura%20de%20pantalla%202026-11-30%20225910.png)
 ![](https://fabricate.hackclub-assets.com/b8ddab40a3efb27a308774170eff23f55e9dd44280d73b514fde2d54ff109b40/image-png/Captura%20de%20pantalla%202026-11-30%20233629.png)
 ![](https://fabricate.hackclub-assets.com/a0915aebfbdba9c3c43fb91d64f845b88a6c6e17d1cdf82af98acafe8a6ea2af/image-png/Captura%20de%20pantalla%202026-11-30%20233635.png)
 ![](https://fabricate.hackclub-assets.com/9c0dfbbd2c33e6ec5673d2e248fba77b97ff5666dff6134783d1c4666fbce815/image-png/Captura%20de%20pantalla%202026-11-30%20233639.png)
